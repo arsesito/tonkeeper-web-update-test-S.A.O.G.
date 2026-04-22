@@ -4245,7 +4245,7 @@ __metadata:
     copy-to-clipboard: "npm:^3.3.3"
     i18next: "npm:^22.1.4"
     i18next-browser-languagedetector: "npm:^7.0.2"
-    i18next-http-backend: "npm:^2.0.2"
+    i18next-http-backend: "npm:^3.0.5"
     process: "npm:^0.11.10"
     react: "npm:^18.2.0"
     react-app-rewired: "npm:^2.2.1"
@@ -4336,7 +4336,7 @@ __metadata:
     fs-extra: "npm:^11.2.0"
     i18next: "npm:^22.1.4"
     i18next-browser-languagedetector: "npm:^7.0.2"
-    i18next-http-backend: "npm:^2.0.2"
+    i18next-http-backend: "npm:^3.0.5"
     process: "npm:^0.11.10"
     react: "npm:^18.2.0"
     react-dom: "npm:^18.2.0"
@@ -4370,7 +4370,7 @@ __metadata:
     fs-extra: "npm:^11.2.0"
     i18next: "npm:^22.1.4"
     i18next-browser-languagedetector: "npm:^7.0.2"
-    i18next-http-backend: "npm:^2.0.2"
+    i18next-http-backend: "npm:^3.0.5"
     process: "npm:^0.11.10"
     react: "npm:^18.2.0"
     react-dom: "npm:^18.2.0"
@@ -8400,12 +8400,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cross-fetch@npm:4.0.0":
-  version: 4.0.0
-  resolution: "cross-fetch@npm:4.0.0"
+"cross-fetch@npm:4.1.0":
+  version: 4.1.0
+  resolution: "cross-fetch@npm:4.1.0"
   dependencies:
-    node-fetch: "npm:^2.6.12"
-  checksum: 10/e231a71926644ef122d334a3a4e73d9ba3ba4b480a8a277fb9badc434c1ba905b3d60c8034e18b348361a09afbec40ba9371036801ba2b675a7b84588f9f55d8
+    node-fetch: "npm:^2.7.0"
+  checksum: 10/07624940607b64777d27ec9c668ddb6649e8c59ee0a5a10e63a51ce857e2bbb1294a45854a31c10eccb91b65909a5b199fcb0217339b44156f85900a7384f489
   languageName: node
   linkType: hard
 
@@ -11809,12 +11809,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"i18next-http-backend@npm:^2.0.2":
-  version: 2.4.2
-  resolution: "i18next-http-backend@npm:2.4.2"
+"i18next-http-backend@npm:^3.0.5":
+  version: 3.0.5
+  resolution: "i18next-http-backend@npm:3.0.5"
   dependencies:
-    cross-fetch: "npm:4.0.0"
-  checksum: 10/faf8297cebc1f700308ef30c33b308f0efb0fab036292c8cb74f9b806e1a75edec6ed41d288067525337f06c0ebd1df51c7298d1c2f50a2223560726ca1e61c3
+    cross-fetch: "npm:4.1.0"
+  checksum: 10/a0a9b75c05e335e1bb6dcf4ff81723e82700f1d16809b55e121054b1822068c72947d9661e29293c24294af6d1d9532999e7445518606a6964fadc7e779eb777
   languageName: node
   linkType: hard
 
@@ -13795,7 +13795,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"node-fetch@npm:^2.6.12, node-fetch@npm:^2.6.7":
+"node-fetch@npm:^2.6.7, node-fetch@npm:^2.7.0":
   version: 2.7.0
   resolution: "node-fetch@npm:2.7.0"
   dependencies:
